@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-sky text-navy antialiased;
+    background-image:
+      linear-gradient(rgba(28, 58, 91, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(28, 58, 91, 0.08) 1px, transparent 1px),
+      linear-gradient(180deg, #d7ecf8 0%, #f1f9fd 100%);
+    background-size:
+      40px 40px,
+      40px 40px,
+      100% 100%;
+    background-attachment: fixed;
+  }
+
+  /* Une seule police de titres, condensée et en capitales, comme les maquettes. */
+  h1,
+  h2,
+  h3 {
+    @apply font-display font-bold uppercase tracking-wide;
+  }
+}
+
+@layer components {
+  .titre {
+    @apply font-display text-2xl font-bold uppercase tracking-wide text-navy;
+  }
+
+  .carte {
+    @apply rounded-[14px] border-[1.5px] border-orange/45 bg-white shadow-carte;
+  }
+
+  /* Coin supérieur droit coupé, comme les cartes de statistiques de la maquette. */
+  .carte-coupee {
+    clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
+  }
+
+  .carte-coupee::before {
+    content: "";
+  }
+
+  .pastille {
+    @apply inline-block h-2 w-2 rounded-full;
+  }
+
+  .champ {
+    @apply h-11 w-full rounded-lg border-[1.5px] border-navy/15 bg-sky-light px-3 text-[15px]
+      text-navy outline-none placeholder:text-navy/35 focus:border-orange focus:bg-white;
+  }
+}
+
+/* Le quadrillage des maquettes reste discret sur mobile. */
+@media (max-width: 480px) {
+  body {
+    background-size:
+      32px 32px,
+      32px 32px,
+      100% 100%;
+  }
+}

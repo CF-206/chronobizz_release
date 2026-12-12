@@ -1,0 +1,18 @@
+{
+  "name": "ChronoBizz — pointage & heures",
+  "short_name": "ChronoBizz",
+  "description": "Badgeuse et suivi des heures de travail pour les PME.",
+  "start_url": "/pointage",
+  "display": "standalone",
+  "background_color": "#D7ECF8",
+  "theme_color": "#F7931E",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/icone.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

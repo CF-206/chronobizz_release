@@ -1,0 +1,49 @@
+# Outils de travail locaux (non publiés)
+.agents/
+AGENTS.md
+doc/maquettes/
+*.bak.md
+comptes-locaux.md
+
+# Secrets (Vercel fournit les variables au build, rien n'est versionné)
+.env
+.env.*
+!.env.example
+*.pem
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+*.log
+
+# Documents de travail et binaires non publiés (les originaux restent en local)
+*.pdf
+/supabase/
+/lancer-chronobizz.cmd
+/PLAN.md
+/JOURNAL.md
+/cahier_des_charges.md
+/problematiques_metier.md
+/doc/schema-supabase.md
+
+# Vercel
+.vercel/
+
+# Éditeurs / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
